@@ -1,0 +1,9 @@
+# 公開するものだけを指定（設計書などの内部資料は公開しない）
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/diagnosis-01/
+!/shared/
+/shared/*
+!/shared/style.css

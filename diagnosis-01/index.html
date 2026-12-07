@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>採用・定着課題チェック｜無料・約5分</title>
+<meta name="description" content="病院・クリニック・介護・障害福祉の管理者向け。採用しても定着しない原因が「人の見極め」か「職場の環境」かを、約5分で確かめる無料のセルフチェックです。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Barlow:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body data-step="intro">
+
+<a class="skip no-print" href="#main">本文へ移動</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <span class="site-name">採用・定着課題チェック</span>
+    <span class="site-for">医療・介護・福祉の事業所向け</span>
+  </div>
+</header>
+
+<div id="progress" class="progress no-print" hidden>
+  <div class="wrap progress-inner">
+    <div class="progress-row">
+      <span class="progress-pct" id="progress-pct">0%</span>
+      <span class="progress-rest" id="progress-rest">残り約5分</span>
+      <button type="button" class="link-btn" data-act="restart">最初からやり直す</button>
+    </div>
+    <div class="progress-track" id="progress-bar" role="progressbar" aria-label="回答の進み具合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </div>
+</div>
+
+<main id="main" class="wrap">
+
+  <!-- 1. イントロ -->
+  <section id="s-intro" class="screen" hidden>
+    <ul class="facts"><li>無料</li><li>約5分</li><li>登録不要</li></ul>
+    <h1 class="hero-title" tabindex="-1" data-focus>
+      <span>採用しても、<em>定着しない</em>。</span>
+      <span>その原因は、どこにありますか。</span>
+    </h1>
+    <p class="lead">原因が「人の見極め」にあるのか、「職場の環境」にあるのか。6つの領域の点数から詰まりどころを切り分けて、次に取り組むことをお伝えします。</p>
+    <div class="hero-cta">
+      <button type="button" class="btn btn-primary" data-act="start">チェックをはじめる</button>
+      <p class="muted small">回答はこの端末の中だけで集計され、<br>送信されません。</p>
+    </div>
+
+    <div id="resume"></div>
+
+    <div class="card">
+      <h2 class="h2">見ていく6つの領域</h2>
+      <p class="muted small">4つのグループに分けて確かめます。</p>
+      <div id="areas" class="areas"></div>
+    </div>
+
+    <div class="card">
+      <h2 class="h2">3つの診断の、はじめの一歩です</h2>
+      <ol class="steps3">
+        <li class="step3">
+          <img src="images/dx01.jpg" alt="" width="720" height="441">
+          <div class="step3-body">
+            <span class="step3-tag">診断 01<span class="step3-now">今ここ・無料</span></span>
+            <strong class="step3-name">採用・定着課題チェック</strong>
+            <span class="step3-desc">課題を見つける</span>
+          </div>
+        </li>
+        <li class="step3">
+          <img src="images/dx02.jpg" alt="" width="720" height="477">
+          <div class="step3-body">
+            <span class="step3-tag">診断 02</span>
+            <strong class="step3-name">企業の採用基盤・採用準備診断</strong>
+            <span class="step3-desc">自社の価値と求める人物像を明確にする</span>
+          </div>
+        </li>
+        <li class="step3">
+          <img src="images/dx03.jpg" alt="" width="720" height="477">
+          <div class="step3-body">
+            <span class="step3-tag">診断 03</span>
+            <strong class="step3-name">企業・応募者マッチング診断</strong>
+            <span class="step3-desc">応募者との相性を確かめる</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="start-box">
+      <p class="start-title">まずは、いまの状態を確かめる</p>
+      <button type="button" class="btn btn-primary" data-act="start">チェックをはじめる</button>
+    </div>
+  </section>
+
+
+  <!-- 2. 基本情報 -->
+  <section id="s-profile" class="screen" hidden></section>
+
+  <!-- 3. 症状チェック -->
+  <section id="s-items" class="screen" hidden></section>
+
+  <!-- 4. 傾向・離職理由 -->
+  <section id="s-pattern" class="screen" hidden></section>
+
+  <!-- 5. 結果 -->
+  <section id="s-result" class="screen" hidden></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">この診断は傾向をつかむための簡易チェックです。結果は事業所の状況を断定するものではありません。</p>
+    <p class="operator">運営：◯◯</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+
+<script src="js/logic.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
